@@ -8,6 +8,7 @@ The term **zero-token memory operations** means that memory construction, organi
 
 ## 📢 News
 
+- **[2026-12-23]** 🚀 **Zero-Mem expands to coding agents and creative writing!** Thanks to [@viethuynh243](https://github.com/viethuynh243/ZeroMem) for bringing Zero-Mem to **Claude Code** with evidence-based abstention, and [@ThanhTNV](https://github.com/ThanhTNV/Novel-Generator) for adapting Zero-Mem to **Vietnamese novel generation**.
 - **[2026-12-22]** 🎉 **Zero-Mem joins the [Hermes Agent](https://github.com/NousResearch/hermes-agent) (⭐ 275K+) and [Pi Coding Agent](https://github.com/earendil-works/pi) (⭐ 128K+) ecosystems!** Special thanks to [@ptaranat](https://github.com/ptaranat/zeromem) and [@woolcoxm](https://github.com/woolcoxm/zero-mem-pi) for their community implementations in Rust and TypeScript, respectively. The Hermes plugin is also available on the [official Hermes Marketplace](https://hermesagent.com/marketplace/zeromem).
 - **[2026-10-26]** Our **[Code](https://https://github.com/Zero-Mem/Zero-mem)** is released!
 - **[2026-07-31]** We release the paper **[Zero-Mem](https://arxiv.org/abs/2607.29377)**.
