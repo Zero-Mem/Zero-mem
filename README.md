@@ -14,6 +14,19 @@ The term **zero-token memory operations** means that memory construction, organi
 - **[2026-07-31]** We release the paper **[Zero-Mem](https://arxiv.org/abs/2607.29377)**.
 ---
 
+## 🌍 Community Implementations & Applications
+
+We thank the open-source community for independently implementing and adapting Zero-Mem across different platforms and domains.
+
+| Project | Application | Highlights |
+| :--- | :--- | :--- |
+| [ZeroMem for Hermes](https://github.com/ptaranat/zeromem) | Hermes Agent | Rust implementation available on the [Hermes Marketplace](https://hermesagent.com/marketplace/zeromem). |
+| [Zero-Mem for Pi](https://github.com/woolcoxm/zero-mem-pi) | Pi Coding Agent | TypeScript implementation with INT8 quantization and HNSW indexing. |
+| [ZeroMem for Claude Code](https://github.com/viethuynh243/ZeroMem) | Claude Code | Cross-session memory with evidence-based abstention. |
+| [Novel-Generator](https://github.com/ThanhTNV/Novel-Generator) | Vietnamese Novel Generation | Graph-based narrative memory for cross-chapter consistency. |
+
+Have you built something with Zero-Mem? Feel free to open an issue or submit a PR to get listed here!
+
 ## 🔎 Overview
 
 - **Original traces as the source of record.** Retrieved evidence retains its source and available session, speaker, and temporal metadata.
