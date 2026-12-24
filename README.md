@@ -16,7 +16,7 @@ The term **zero-token memory operations** means that memory construction, organi
 
 ## 🌍 Community Implementations & Applications
 
-We thank the open-source community for independently implementing and adapting Zero-Mem across different platforms and domains.
+We thank the open-source community for implementing, integrating, and extending Zero-Mem across diverse platforms and applications.
 
 | Project | Application | Highlights |
 | :--- | :--- | :--- |
@@ -24,6 +24,9 @@ We thank the open-source community for independently implementing and adapting Z
 | [Zero-Mem for Pi](https://github.com/woolcoxm/zero-mem-pi) | Pi Coding Agent | TypeScript implementation with INT8 quantization and HNSW indexing. |
 | [ZeroMem for Claude Code](https://github.com/viethuynh243/ZeroMem) | Claude Code | Cross-session memory with evidence-based abstention. |
 | [Novel-Generator](https://github.com/ThanhTNV/Novel-Generator) | Vietnamese Novel Generation | Graph-based narrative memory for cross-chapter consistency. |
+| [OMP Harness Plugin](https://github.com/TienDat11/omp-harness-plugin) | OMP Coding Agent | Project-level memory with a Python bridge to the official Zero-Mem implementation. |
+| [pi-zero-mem](https://github.com/skorotkiewicz/zero-mem) | Pi Coding Agent | Independent implementation featuring dual-view retrieval, evidence closure, and calibration. |
+| [localmem](https://github.com/sdc-ren/localmem) | Claude Code, Codex CLI, Antigravity & Kiro | Zero-Mem-inspired SQLite memory shared across coding agents with LLM-free retrieval. |
 
 Have you built something with Zero-Mem? Feel free to open an issue or submit a PR to get listed here!
 
